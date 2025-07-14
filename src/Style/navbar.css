@@ -1,0 +1,62 @@
+/*.itemContainers {
+  background: linear-gradient(
+    to right,
+    bisque,
+    rgb(245, 188, 118),
+    rgba(184, 112, 24, 0.884)
+  );
+  max-width: 15rem;
+  padding: 0.5rem;
+  box-shadow: 4px 4px 5px rgba(36, 36, 36, 0.863);
+  margin-top: 2rem;
+  border-radius: 1rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.icon-shopping {
+  font-size: 1.5rem;
+  margin-right: 0.5rem;
+  color: tomato;
+}
+
+.search-container {
+  padding: 0.5rem;
+  max-width: 18.8rem;
+  background: linear-gradient(
+    to right,
+    bisque,
+    rgb(245, 188, 118),
+    rgba(184, 112, 24, 0.884)
+  );
+  box-shadow: 4px 4px 10px hsla(0, 0%, 0%, 0.781);
+  border-radius: 1rem;
+}
+
+.search-icons {
+  color: tomato;
+  margin-right: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.search-input {
+  border-style: ridge black;
+  border-radius: 1rem;
+  padding: 0.4rem;
+  max-width: 15rem;
+}
+
+.clear-btn-search {
+  background-color: tomato;
+  border: solid black 1px;
+  margin-left: 0.4rem;
+  padding: 5px 20px 5px;
+  border-radius: 0.5rem;
+}
+
+.clear-btn-search:hover {
+  background-color: rgb(189, 29, 1);
+  color: antiquewhite;
+  cursor: pointer;
+  box-shadow: 4px 4px 7px rgba(36, 36, 36, 0.815);
+}
+*/

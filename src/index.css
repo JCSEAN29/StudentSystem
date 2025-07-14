@@ -1,0 +1,37 @@
+
+
+
+.Cards{
+  border: 1px hsl(0, 2%, 42%) solid;
+  border-radius: 5px;
+ 
+  padding:1rem;
+  width: 20vw;
+  box-shadow: 5px 5px 8px  hsla(0, 0%, 0%, 0.171);
+  position: relative;
+  text-align: center;
+  margin: 5px;
+  display: inline-block;
+}
+
+.Card-Image{
+  max-width: 100%;
+  height:auto;
+  margin-bottom: 10px;
+}
+
+.PersonContainer{
+  border: solid black 1px;
+  margin: 1rem;
+ text-align: center;
+ width: 40vw;
+ height: auto;
+ box-shadow: 6px 6px 8px hsla(0, 0%, 0%, 0.384);
+}
+
+@media(max-width: 375px){
+  .Name{
+  font-size: 0.8rem;
+}
+}
+
